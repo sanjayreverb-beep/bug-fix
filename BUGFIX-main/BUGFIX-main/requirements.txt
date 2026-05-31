@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+psutil
+openai
+anthropic
+pydantic
+radon
+pip-audit
+bandit
+safety
+rich
+google-generativeai
+loguru
+fpdf2
